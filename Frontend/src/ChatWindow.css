@@ -1,0 +1,264 @@
+.chatWindow {
+  background:
+    radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.025), transparent 38%),
+    #212121;
+  min-height: 100vh;
+  width: 100%;
+  margin-left: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  transition: margin-left 0.3s ease, width 0.3s ease;
+  position: relative;
+}
+
+.chatWindow.chat-with-sidebar {
+  width: calc(100% - 320px);
+  margin-left: 320px;
+}
+
+/* navbar */
+.navbar {
+  width: 100%;
+  min-height: 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 18px 0 20px;
+  position: relative;
+  z-index: 50;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #e9e9e9;
+}
+
+.nav-title i {
+  font-size: 10px;
+  color: #777;
+  margin-left: 4px;
+}
+
+.open-sidebar-btn,
+.userIcon {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  color: #aaa;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.open-sidebar-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+}
+
+.open-sidebar-btn:hover,
+.userIcon:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.userIconDiv {
+  position: relative;
+}
+
+.userIcon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* chat input */
+.chatInput {
+  width: 100%;
+  padding: 0 20px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.inputBox {
+  width: 100%;
+  position: relative;
+  max-width: 700px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inputBox input {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.055);
+  padding: 17px 55px 17px 18px;
+  font-size: 14px;
+  border-radius: 15px;
+  color: #eee;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.14);
+  transition: 0.2s ease;
+}
+
+.inputBox input:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.inputBox input::placeholder {
+  color: #777;
+}
+
+#submit {
+  cursor: pointer;
+  height: 36px;
+  width: 36px;
+  font-size: 15px;
+  position: absolute;
+  right: 10px;
+  border: 0;
+  border-radius: 10px;
+  background: #eee;
+  color: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s ease;
+}
+
+#submit i {
+  color: #222;
+}
+
+#submit:hover:not(:disabled) {
+  transform: translateY(-1px) scale(1.03);
+  background: #fff;
+}
+
+#submit:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.info {
+  font-size: 11px;
+  padding: 8px 0 0;
+  color: #777;
+  margin: 0;
+}
+
+/* account dropdown */
+.dropDown {
+  position: absolute;
+  top: 58px;
+  right: 18px;
+  width: 235px;
+  background: rgba(45, 45, 45, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  padding: 8px;
+  border-radius: 14px;
+  text-align: left;
+  z-index: 1000;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.4);
+  animation: menuIn 0.16s ease;
+}
+
+@keyframes menuIn {
+  from { opacity: 0; transform: translateY(-5px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.profile-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px;
+}
+
+.profile-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee;
+}
+
+.profile-avatar i { color: #222; }
+
+.profile-summary strong,
+.profile-summary span {
+  display: block;
+}
+
+.profile-summary strong {
+  font-size: 13px;
+  color: #eee;
+}
+
+.profile-summary span {
+  margin-top: 2px;
+  font-size: 11px;
+  color: #777;
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dropDownDivider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.07);
+  margin: 5px 2px;
+}
+
+.dropDownItem {
+  font-size: 13px;
+  margin: 2px 0;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 9px;
+  color: #ccc;
+}
+
+.dropDownItem i {
+  width: 20px;
+  color: #999;
+}
+
+.dropDownItem:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .chatWindow.chat-with-sidebar,
+  .chatWindow.chat-full {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .navbar {
+    padding: 0 14px;
+  }
+
+  .chatInput {
+    padding: 0 12px 10px;
+  }
+}

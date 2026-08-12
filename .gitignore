@@ -1,0 +1,10 @@
+
+!.env.example
+# Environment variables
+# Node.js dependencies
+# macOS system files
+.DS_Store
+.env
+.env.*
+dist/
+node_modules/

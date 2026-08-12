@@ -1,0 +1,249 @@
+.loginPage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #212121;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 420px;
+  background: #2f2f2f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 35px;
+  box-sizing: border-box;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  animation: loginCardAppear 0.5s ease;
+}
+
+@keyframes loginCardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.loginLogo {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 18px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: white;
+  color: #222;
+
+  border-radius: 50%;
+
+  font-size: 26px;
+  font-weight: 700;
+
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.12);
+}
+
+.loginCard h1 {
+  margin: 0;
+  text-align: center;
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.loginSubtitle {
+  text-align: center;
+  color: #a9a9a9;
+  margin: 8px 0 30px;
+  font-size: 14px;
+}
+
+.inputGroup {
+  margin-bottom: 18px;
+}
+
+.inputGroup label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 14px;
+  color: #d0d0d0;
+}
+
+.inputGroup input {
+  width: 100%;
+  height: 45px;
+
+  box-sizing: border-box;
+
+  padding: 0 14px;
+
+  border-radius: 10px;
+
+  border: 1px solid #555;
+  outline: none;
+
+  background: #212121;
+  color: white;
+
+  font-size: 14px;
+
+  transition: 0.2s;
+}
+
+.inputGroup input:focus {
+  border-color: #888;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.05);
+}
+
+.inputGroup input::placeholder {
+  color: #777;
+}
+
+.loginButton {
+  width: 100%;
+  height: 46px;
+
+  margin-top: 5px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: white;
+  color: #222;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.loginButton:hover {
+  background: #e5e5e5;
+  transform: translateY(-1px);
+}
+
+.loginButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.loginError {
+  padding: 10px 12px;
+  margin-bottom: 15px;
+
+  border-radius: 8px;
+
+  background: rgba(239, 68, 68, 0.12);
+  color: #f87171;
+
+  font-size: 13px;
+}
+
+.loginSuccess {
+  padding: 10px 12px;
+  margin-bottom: 15px;
+
+  border-radius: 8px;
+
+  background: rgba(34, 197, 94, 0.12);
+  color: #4ade80;
+
+  font-size: 13px;
+}
+
+.switchAccount {
+  margin-top: 22px;
+
+  text-align: center;
+
+  color: #999;
+  font-size: 14px;
+}
+
+.switchAccount button {
+  display: inline;
+  margin: 0 0 0 5px;
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  color: white;
+
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.switchAccount button:hover {
+  text-decoration: underline;
+}
+
+.guestOption {
+  margin-top: 25px;
+  padding-top: 20px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  text-align: center;
+}
+
+.guestOption span {
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: #777;
+  font-size: 12px;
+}
+
+.guestOption button {
+  width: 100%;
+
+  margin: 0;
+  padding: 10px;
+
+  border: 1px solid #555;
+  border-radius: 10px;
+
+  background: transparent;
+  color: #ddd;
+
+  cursor: pointer;
+}
+
+.guestOption button:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.loginFooter {
+  margin: 25px 0 0;
+
+  text-align: center;
+
+  color: #666;
+  font-size: 12px;
+}
+
+@media (max-width: 500px) {
+  .loginCard {
+    padding: 25px 20px;
+    border-radius: 16px;
+  }
+
+  .loginCard h1 {
+    font-size: 23px;
+  }
+}
